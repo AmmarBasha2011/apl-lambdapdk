@@ -3,7 +3,7 @@
  "package": "lambdapdk",
  "version": "1.0.0",
  "title": "مكتبة lambdapdk للغة APL",
- "description": "مكتبة lambdapdk للغة APL. كلمات عربية للغة APL تلف حزمة lambdapdk.",
+ "description": "أطقم تصميم العمليات مفتوحة المصدر بأسماء عربية: عُقد ASAP7 وGT2N.",
  "entry": "lambdapdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
